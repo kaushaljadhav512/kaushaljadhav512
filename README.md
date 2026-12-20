@@ -1,24 +1,27 @@
 ### Hi, I'm Kaushal 👋
 
-I'm a robotics engineer, currently doing a Master of Science in Robotic Systems Development (MRSD) at Carnegie Mellon University. I work on planning and learning for mobile robots and manipulators: coverage and motion planning, reinforcement learning, and learned planners for autonomous driving.
+I'm a robotics master's student (MRSD) at Carnegie Mellon University, currently working with **FieldAI** to teach a **Unitree G1 humanoid** to climb ship stairs with reinforcement learning. Before CMU, I spent nearly two years at **Samsung** making robot vacuums clean faster.
 
-- 🤖 Before CMU, I spent two years at **Samsung R&D Institute India** building navigation for robot vacuum cleaners. I built a cell-decomposition and TSP coverage planner that improved cleaning performance by 7%. I also built an RL coverage planner that cut cleaning time by 3.15% over the state of the art, which led to a first-author paper. As an intern, I built 2D LiDAR person tracking that shipped on-device.
-- 🏁 I won **1st place out of 10 teams** in the F1TENTH autonomous racing competition at CMU.
-- 🎓 B.Tech in Electrical Engineering, **IIT Bombay**. I was Convener of the Electronics and Robotics Club.
+🌐 **Portfolio, with videos and results: [kaushaljadhav512.github.io](https://kaushaljadhav512.github.io)**
 
-#### Featured projects
+#### Projects
 
-- **[diffusion-planner-scorer](https://github.com/kaushaljadhav512/diffusion-planner-scorer)**: adds best-of-K sampling and learned trajectory selection to Diffusion Planner. It improves the nuPlan Test14-hard closed-loop score by 2.3 points, and its transformer verifier scores candidates in about 1 ms, versus 36 ms for PDM.
-- **[forge_blocks](https://github.com/kaushaljadhav512/forge_blocks)**: sim-to-real, force-guided block insertion on a Franka arm. Reproduces FORGE in Isaac Lab as a baseline for adding moment feedback.
-- **[moveit_cartesian](https://github.com/kaushaljadhav512/moveit_cartesian)**: constant-velocity Cartesian motion planning for a UR10e on a vertical lift, with ROS 2 and MoveIt 2.
-- **[Algorithmic-Trading](https://github.com/kaushaljadhav512/Algorithmic-Trading)**: 🥈 first runner-up in WnCC Codewars at IIT Bombay, with a mean-reversion trading bot for a simulated market.
-- **[IITB-RISC](https://github.com/kaushaljadhav512/IITB-RISC)**: a 16-bit multi-cycle RISC processor designed in VHDL.
+- 🦿 **[Humanoid stair climbing with RL](https://kaushaljadhav512.github.io/projects/g1-stair-climbing.html)** (MRSD capstone, sponsored by FieldAI, in progress): one PPO policy that climbs up, backs down and stands on command. 6/6 real-robot trials on a practice stair; trained against a noisy, delayed stair pose and checked in IsaacGym, Isaac Sim and MuJoCo. Code is private; the page has the details.
+- 🦾 **[forge_blocks](https://github.com/kaushaljadhav512/forge_blocks)**: sim-to-real force-guided peg insertion on a Franka Panda, trained in Isaac Lab. With a friction model fitted to the real arm, the policy inserted 89% of pegs vs. 62% without it (under 3 mm of hole error), across 720 real-robot trials. [Project page](https://kaushaljadhav512.github.io/projects/franka-peg-insertion.html)
+- 🚗 **[diffusion-planner-scorer](https://github.com/kaushaljadhav512/diffusion-planner-scorer)**: learned trajectory selection for Diffusion Planner on nuPlan. Best-of-K sampling raised the Test14-hard closed-loop score by 2.0 points over three seeds, and a transformer verifier picks among 16 candidates in 4.3 ms, 7× faster than rule-based scoring. [Project page](https://kaushaljadhav512.github.io/projects/diffusion-planner.html)
+- 🦾 **[moveit_cartesian](https://github.com/kaushaljadhav512/moveit_cartesian)**: constant-velocity Cartesian motion planning for a UR10e on a vertical lift, with ROS 2 and MoveIt 2.
+- 🏁 **F1TENTH**: 1st place out of 10 teams in the autonomous racing competition, Robot Mobility course at CMU.
+
+#### Before CMU
+
+- 🤖 **Samsung R&D Institute India** (2024–2026): a coverage planner with cellular decomposition and TSP traversal that cut robot-vacuum cleaning time by 7%, and an RL coverage planner that beat the state of the art by 3.15%, leading to a first-author paper. As an intern, 2D LiDAR person tracking that shipped in product (runner-up, CTO's Project Award).
+- 🎓 **IIT Bombay**, B.Tech in Electrical Engineering. Convener of the Electronics and Robotics Club. Side projects: [Algorithmic-Trading](https://github.com/kaushaljadhav512/Algorithmic-Trading) (🥈 WnCC Codewars) and [IITB-RISC](https://github.com/kaushaljadhav512/IITB-RISC), a 16-bit RISC processor in VHDL.
 
 #### Skills
 
 - **Languages:** C++, Python
-- **Robotics:** ROS / ROS 2, Nav2, MoveIt 2, Gazebo, MuJoCo, Isaac Sim / Isaac Lab, path planning (A\*, RRT, PRM, DWA)
-- **ML:** PyTorch, Transformers, diffusion-based planning, PPO, SAC, curriculum learning
+- **Robotics:** sim-to-real, Isaac Sim / Isaac Lab, IsaacGym, MuJoCo, Gazebo, ROS / ROS 2, Nav2, MoveIt 2, path planning (A\*, RRT, PRM, DWA)
+- **ML:** PPO, SAC, curriculum learning, domain randomization, PyTorch, Transformers, diffusion-based planning
 
 #### Contact
 
